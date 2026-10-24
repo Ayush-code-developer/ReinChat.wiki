@@ -63,8 +63,6 @@ New to ReinChat? Start with the relevant guide:
 - [PlaceholderAPI](PlaceholderAPI)
 - [Troubleshooting](Troubleshooting)
 
-Some linked pages may still be under construction.
-
 ---
 
 ## Project Information
