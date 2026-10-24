@@ -243,28 +243,31 @@ The `apply-filters` setting controls whether public chat messages are checked by
 apply-filters: true
 ```
 
+
 ### Rank Prefixes and Formats
 
 Global chat also contains `default-group` and `groups` sections.
 
-The `default-group` section defines the fallback prefix and format used when a player does not match a configured group.
+The `default-group` section defines the fallback prefix and format used when a player does not match any configured group.
 
-The `groups` section defines rank-specific prefixes and formats. Groups are checked from top to bottom, and the first matching group is used.
+The group keys should correspond to the group names used by your permission plugin, such as LuckPerms.
 
-For example:
+By default, ReinChat checks for the permission `group.<group-id>` for each configured group. For example, if `admin` exists under `groups`, a player with the `group.admin` permission will match that group and receive its configured prefix and chat format.
+
+In LuckPerms, you can grant the corresponding permission to a group so its members inherit it. ReinChat checks permissions rather than group membership directly. You can also override the permission ReinChat checks by adding a `permission` field to the group configuration:
 
 ```yaml
-default-group:
-  prefix: "<dark_gray>[<green>Member<dark_gray>]"
-  format: "<prefix> <name> <dark_gray>» <message>"
-
 groups:
   admin:
+    permission: "rank.admin"
     prefix: "<dark_gray>[<red>Admin<dark_gray>]"
     format: "<prefix> <name> <dark_gray>» <message>"
 ```
 
-The group keys should correspond to the group names used by your permission setup, unless you configure a different group name or permission check.
+With this example, ReinChat checks `rank.admin` instead of `group.admin`.
+
+Groups are checked from top to bottom, and the first matching group is used. If a player has multiple matching group permissions, place the higher-priority group first.
+
 
 ## Applying Changes
 
