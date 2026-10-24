@@ -37,9 +37,9 @@ Designed around YAML configuration, ReinChat lets server administrators customiz
 - Administrative commands, including `/sudo`.
 - Configurable item, inventory, and ender-chest previews in chat.
 
-### Integrations
-- Optional PlaceholderAPI integration.
-- ReinCore dependency.
+### Integrations & Dependencies
+- **ReinCore** — Required companion plugin; must be installed separately.
+- **PlaceholderAPI** — Optional integration.
 
 ---
 
