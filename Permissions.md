@@ -10,7 +10,7 @@ You can assign these permissions to players or groups through your server's perm
 
 | Permission | Default | Description |
 |---|---|---|
-| `reinchat.admin` | Operators | Grants access to the ReinChat administrative permission group and its listed child permissions. |
+| `reinchat.admin` | Operators | Grants access to the ReinChat administrative permission group and most of the existing permissions. |
 | `reinchat.view` | Operators | Allows viewing inventory and ender-chest snapshots. |
 | `reinchat.show.bypasscooldown` | Operators | Bypasses the chat display cooldown. |
 | `reinchat.socialspy` | Operators | Allows viewing private messages through SocialSpy. |
