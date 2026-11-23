@@ -29,7 +29,56 @@ The exact behavior depends on the rules and settings in your configuration file.
 
 ## Chat Offenses
 
-ReinChat can record chat filter offenses, allowing staff to review recorded violations.
+ReinChat records chat filter offenses, allowing staff to review a player's violation history or inspect recent offenses across the server.
+
+Offense records include:
+- Offense ID
+- Timestamp
+- Player name
+- Server
+- Matched filter rule
+- Filter action
+- Original message
+
+### Viewing Player History
+
+Use:
+
+`/chatoffenses <player> [page]`
+
+Displays a player's recorded offenses, with 8 entries per page.
+
+- `<player>` — The player whose offense history you want to inspect.
+- `[page]` — Optional page number. Defaults to page 1.
+
+### Viewing Recent Offenses
+
+Use:
+
+`/chatoffenses recent [count]`
+
+Displays the most recent offenses across all players.
+
+- `[count]` — Optional number of entries to display. Defaults to 10, with a maximum of 25.
+
+### Clearing Offenses
+
+Use:
+
+`/chatoffenses clear <player>`
+
+Deletes all recorded offenses for the specified player.
+
+Requires the `reinchat.offenses.clear` permission.
+
+### Permissions
+
+| Permission | Description |
+|---|---|
+| `reinchat.offenses` | View recorded chat filter offenses |
+| `reinchat.offenses.clear` | Clear a player's recorded offenses |
+
+### Storage
 
 Offense storage supports:
 
@@ -38,14 +87,7 @@ Offense storage supports:
 
 The database type and connection settings are configured in `config.yml`.
 
-Relevant permissions:
-
-| Permission | Description |
-|---|---|
-| `reinchat.offenses` | View recorded chat filter offenses |
-| `reinchat.offenses.clear` | Clear a player's recorded offenses |
-
-The `/chatoffenses` command (alias: `/offenses`) provides access to offense management.
+The `/offenses` alias can also be used instead of `/chatoffenses`.
 
 ## Chat Channels
 
