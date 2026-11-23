@@ -49,6 +49,24 @@ Channel commands and aliases depend on your server's configuration. Refer to the
 | `/reinchat reload` | Reloads ReinChat configuration and plugin settings. |
 | `/reinchat view <id>` | Opens a supported inventory snapshot using its ID. |
 
+
+## Chat Moderation
+
+| Command | Description |
+|---|---|
+| `/mutechat` | Toggles public chat moderation. When network mute is enabled, the mute state is synchronized across servers. |
+| `/clearchat` | Clears the chat for online players. The number of blank lines is configurable in `config.yml`. |
+
+## Chat Games
+
+| Command | Description |
+|---|---|
+| `/chatgames start` | Starts a randomly selected enabled game. |
+| `/chatgames start <type>` | Starts a specific game type. |
+| `/chatgames stop` | Stops the currently running game. |
+| `/chatgames list` | Lists available game types. |
+
+
 ### Private Message Monitoring
 
 | Command | Aliases | Description |
