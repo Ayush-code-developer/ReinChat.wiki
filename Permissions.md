@@ -19,6 +19,15 @@ You can assign these permissions to players or groups through your server's perm
 | `reinchat.nick.others` | Operators | Allows changing or resetting another player's nickname. |
 | `reinchat.sudo` | Operators | Allows forcing a player to execute a command or send a chat message. |
 | `reinchat.admin.help` | Operators | Allows viewing the ReinChat administration command list. |
+| `reinchat.offenses` | Operators | View recorded chat filter offenses |
+| `reinchat.offenses.clear` | Operators | Clear a player's recorded offenses |
+| `reinchat.mutechat` | Operators | Use `/mutechat` |
+| `reinchat.mutechat.bypass` | Operators | Talk in public chat while it is muted |
+| `reinchat.clearchat` | Operators | Use `/clearchat` |
+| `reinchat.clearchat.bypass` | Operators | Keep your chat history when chat is cleared |
+| `reinchat.chatgames` | Operators | Start and stop chat games |
+| `reinchat.joinmessage` | Everyone | Use `/joinmessage` and its menu |
+| `reinchat.leavemessage` | Everyone | Use `/leavemessage` and its menu |
 
 ## Chat & Display Permissions
 
