@@ -2,11 +2,15 @@
 
 ReinChat includes configurable chat filters to help server administrators moderate messages and reduce spam.
 
+Filters allow administrators to define rules for unwanted content and configure how matching messages are handled.
+
 ## How Filters Work
 
-When a message is checked by the filter system, ReinChat evaluates it against the configured rules. Depending on the matching rule and its configured action, a message may be blocked or modified, and the filter can report the match.
+When a message is checked by the filter system, ReinChat evaluates it against the configured rules.
 
-The available rules, actions, and moderation options are configured in:
+Depending on the matching rule and its configured action, a message may be blocked or modified. Filter matches can also be recorded as chat offenses.
+
+The filter rules and their settings are configured in:
 
 `plugins/ReinChat/filters.yml`
 
@@ -22,6 +26,26 @@ The filter configuration supports moderation options such as:
 - **Staff alerts and Discord webhook notifications** — Configure reporting options for flagged messages, where supported.
 
 The exact behavior depends on the rules and settings in your configuration file.
+
+## Chat Offenses
+
+ReinChat can record chat filter offenses, allowing staff to review recorded violations.
+
+Offense storage supports:
+
+- **SQLite** — Local database storage.
+- **MySQL** — External database storage.
+
+The database type and connection settings are configured in `config.yml`.
+
+Relevant permissions:
+
+| Permission | Description |
+|---|---|
+| `reinchat.offenses` | View recorded chat filter offenses |
+| `reinchat.offenses.clear` | Clear a player's recorded offenses |
+
+The `/chatoffenses` command (alias: `/offenses`) provides access to offense management.
 
 ## Chat Channels
 
