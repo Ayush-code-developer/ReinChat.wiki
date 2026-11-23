@@ -26,8 +26,6 @@ You can assign these permissions to players or groups through your server's perm
 | `reinchat.clearchat` | Operators | Use `/clearchat` |
 | `reinchat.clearchat.bypass` | Operators | Keep your chat history when chat is cleared |
 | `reinchat.chatgames` | Operators | Start and stop chat games |
-| `reinchat.joinmessage` | Everyone | Use `/joinmessage` and its menu |
-| `reinchat.leavemessage` | Everyone | Use `/leavemessage` and its menu |
 
 ## Chat & Display Permissions
 
@@ -37,6 +35,8 @@ You can assign these permissions to players or groups through your server's perm
 | `reinchat.show.inventory` | Everyone | Allows using inventory display in chat. |
 | `reinchat.show.enderchest` | Everyone | Allows using ender-chest display in chat. |
 | `reinchat.afk` | Everyone | Allows using `/afk` and receiving automatic AFK status tracking. |
+| `reinchat.joinmessage` | Everyone | Use `/joinmessage` and its menu |
+| `reinchat.leavemessage` | Everyone | Use `/leavemessage` and its menu |
 
 ## Understanding Defaults
 
