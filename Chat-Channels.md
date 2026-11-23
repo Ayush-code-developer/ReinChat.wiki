@@ -269,6 +269,18 @@ With this example, ReinChat checks `rank.admin` instead of `group.admin`.
 Groups are checked from top to bottom, and the first matching group is used. If a player has multiple matching group permissions, place the higher-priority group first.
 
 
+### Scoreboard Teams Integration
+
+ReinChat supports Minecraft's vanilla scoreboard teams as an additional way to determine a player's chat group, prefix, and message format.
+
+This integration is configured in `global.yml` using the `scoreboard-teams` section:
+
+```yaml
+scoreboard-teams:
+  enabled: true
+  fallback-to-team-prefix: false
+```
+
 ## Applying Changes
 
 After creating or editing channel configuration files, run:
